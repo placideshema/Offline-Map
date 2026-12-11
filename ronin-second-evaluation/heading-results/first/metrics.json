@@ -1,0 +1,18 @@
+{
+  "starting_course_calibration_s": 15,
+  "calibration_displacement_m": 11.941849475544043,
+  "scored_steps": 2554,
+  "fixed_step_length_m": 0.7,
+  "initial_course": {
+    "rmse_m": 168.56016652154057,
+    "endpoint_m": 55.05801954051246
+  },
+  "magnetic_heading": {
+    "rmse_m": 158.0512245737989,
+    "endpoint_m": 51.88669758239947
+  },
+  "magnetic_uncalibrated": {
+    "rmse_m": 707.8625070887962,
+    "endpoint_m": 61.75719436341748
+  }
+}
