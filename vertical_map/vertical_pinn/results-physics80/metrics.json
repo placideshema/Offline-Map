@@ -1,0 +1,47 @@
+{
+  "training_recordings": [
+    "a000_1",
+    "a001_1",
+    "a002_1",
+    "a003_1",
+    "a004_2",
+    "a005_1",
+    "a027_1",
+    "a028_1",
+    "a030_1",
+    "a031_1",
+    "a033_1",
+    "a034_1"
+  ],
+  "archive_test_recordings": [
+    "a006_2",
+    "a019_3",
+    "a024_1",
+    "a029_1",
+    "a032_1",
+    "a042_2"
+  ],
+  "archive_30s_elevation_change_rmse_m": {
+    "pressure": 0.26658423483180166,
+    "pinn": 0.2531170515751657
+  },
+  "physics_loss_weight": 4.0,
+  "physics_share": 0.8,
+  "walks_without_reference": {
+    "first": {
+      "spans": 1,
+      "pressure_range_m": 30.675151236084716,
+      "pinn_range_m": 27.54682445526123
+    },
+    "second": {
+      "spans": 1,
+      "pressure_range_m": 12.322839208150869,
+      "pinn_range_m": 10.871980741620064
+    },
+    "third": {
+      "spans": 1,
+      "pressure_range_m": 11.496203935349165,
+      "pinn_range_m": 9.9242938850075
+    }
+  }
+}
