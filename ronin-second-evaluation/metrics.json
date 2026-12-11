@@ -1,0 +1,10 @@
+{
+  "duration_s": 193.32534448242188,
+  "path_length_at_1hz_ronin_m": 229.56623890231396,
+  "path_length_at_1hz_gps_m": 289.9813404589373,
+  "raw_horizontal_rmse_m": 94.30123274017517,
+  "rotation_only_horizontal_rmse_m": 68.7660459191199,
+  "rotation_only_endpoint_error_m": 64.5467197489359,
+  "fitted_rotation_degrees": 169.79799951711874,
+  "barometer_elevation_span_m": 13.034318126331181
+}

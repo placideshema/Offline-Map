@@ -1,0 +1,9 @@
+{
+  "detected_steps": 2570,
+  "steps_with_unusable_heading": 0,
+  "stride_m": 0.7,
+  "heading_axis": "screen normal",
+  "path_length_m": 1798.9999999999998,
+  "rotation_only_horizontal_rmse_m": 61.556599453772314,
+  "rotation_only_endpoint_error_m": 55.34520683921824
+}
